@@ -1,0 +1,22 @@
+# 1. Concepto fundamental del PIB
+## 1.1. ¿Qué mide el Producto Interno Bruto?
+### 1.1.1. Producción final dentro del territorio económico
+El Producto Interno Bruto (PIB) cuantifica el valor monetario de todos los bienes y servicios finales producidos dentro de las fronteras geográficas de Colombia durante un periodo determinado (trimestre o año). Para evitar la doble contabilidad, únicamente se registra el valor de los bienes finales o el valor agregado en cada etapa productiva, excluyendo el valor de los insumos y bienes intermedios consumidos en el proceso de transformación.
+### 1.1.2. PIB real (constante) vs. PIB nominal
+El PIB nominal mide la producción utilizando los precios vigentes del mismo periodo en que se generan los bienes y servicios, incorporando tanto cambios en cantidades como variaciones en precios (inflación). Por el contrario, el PIB real (a precios constantes mediante series encadenadas de volumen con año de referencia 2015) aísla el efecto inflacionario para reflejar exclusivamente la expansión o contracción física de la actividad económica.
+
+# 2. Enfoque del gasto y componentes
+## 2.1. Ecuación básica del gasto
+### 2.1.1. Consumo, inversión y sector externo
+Desde la óptica de la demanda agregada (enfoque del gasto), el PIB se descompone en la suma del gasto de consumo final de los hogares y del gobierno general (P.3), la formación bruta de capital o inversión (P.5), y las exportaciones netas (P.6 - P.7). Matemáticamente se expresa como PIB = C + I + G + (X - M), donde la demanda interna (P.8 = P.3 + P.5) refleja la absorción doméstica de la economía colombiana.
+## 2.2. Lectura de pesos (%) y variaciones anuales
+### 2.2.1. Cómo interpretar el peso en el total
+Analizar la participación porcentual de cada agregado permite identificar motores estructurales de la economía: por ejemplo, el consumo final de los hogares representa cerca de tres cuartas partes del PIB colombiano. Complementariamente, las tasas de variación interanual permiten evaluar el dinamismo cíclico de cada rubro y detectar desaceleraciones o impulsos sectoriales.
+
+# 3. Series anuales y trimestrales del DANE
+## 3.1. Dinámica anual y ciclos presidenciales
+### 3.1.1. Lectura de largo plazo (2005 en adelante)
+Las series anuales encadenadas permiten examinar trayectorias estructurales de crecimiento, choques externos (como la caída de precios del petróleo en 2014-2016 o la emergencia sanitaria de 2020) y transiciones de política económica entre distintos periodos presidenciales desde 2005 hasta la actualidad.
+## 3.2. Dinámica trimestral y comparaciones interanuales
+### 3.2.1. Comparación frente al mismo trimestre del año anterior
+Las series originales trimestrales presentan patrones estacionales marcados (por ejemplo, mayor consumo en el cuarto trimestre por festividades de fin de año). Por ello, la variación anual trimestral compara cada trimestre frente al mismo trimestre del año inmediatamente anterior (ej. III trimestre de 2026pr frente a III trimestre de 2025pr), eliminando el sesgo estacional sin alterar los datos originales.
